@@ -1,6 +1,7 @@
 {
   "SLACK_CHANNEL_NAME": "build-status",
   "REPOSITORY_URL": "",
+  "GIT_BRANCH": "master",
   "ENVIRONMENT": "prod",
   "CODE_BASE_PATH": "env/prod",
   "ACTION_MESSAGE": "<channel message>",
